@@ -1,0 +1,8 @@
+# 개인 자료는 저장소에 올리지 않습니다
+/profile.md
+/answers.md
+/지원기록.md
+구직자료/
+tests/pii.local.txt
+__pycache__/
+.DS_Store

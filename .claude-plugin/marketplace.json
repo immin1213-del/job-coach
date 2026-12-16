@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "job-coach",
+  "owner": {
+    "name": "job-coach contributors"
+  },
+  "plugins": [
+    {
+      "name": "job-coach",
+      "description": "이력서 정리 → 7인 서류 리뷰 → 공고 매칭 → 웹 지원서 작성(임시저장까지)",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "job-coach",
+  "version": "0.1.0",
+  "description": "한국 구직자를 위한 이력서 정리·7인 서류 리뷰·공고 매칭·웹 지원서 작성 도우미. 내 구글 드라이브 자료만 근거로 쓰고, 제출은 본인이 합니다.",
+  "license": "MIT",
+  "keywords": ["resume", "job-search", "korean", "cover-letter", "이력서", "자소서", "채용"],
+  "skills": "./skills/"
+}
