@@ -75,7 +75,7 @@ need = {
     "profile-builder": ["증빙", "자료가 없을 때"],
     "resume-review": ["references/prompt.md", "자료가 없을 때"],
     "job-match": ["인용", "자료가 없을 때", "job-posting-match"],
-    "application-filler": ["브라우저 도구가 없으면", "제출", "임시저장"],
+    "application-filler": ["브라우저 도구가 없으면", "제출", "임시저장", "references/ats.md"],
 }
 for s, words in need.items():
     for w in words:

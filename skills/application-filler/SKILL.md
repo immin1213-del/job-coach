@@ -1,6 +1,6 @@
 ---
 name: application-filler
-description: "그리팅·자체 채용 홈페이지 등 웹 채용 지원서를 내 구글 드라이브의 profile.md·answers.md·증빙 원본으로 채운다. 기본정보·학력·경력·자격·자기소개서를 입력하고 임시저장까지만 하며, 제출은 사용자가 직접 한다. Use for filling job application forms, 지원서 작성, 입사지원서 자동 입력, greetinghr."
+description: "그리팅·나인하이어·회사 채용 홈페이지 등 웹 채용 지원서(잡코리아·인크루트·사람인 즉시지원은 사이트 이력서 점검)를 내 구글 드라이브의 profile.md·answers.md·증빙 원본으로 채운다. 기본정보·학력·경력·자격·자기소개서를 입력하고 임시저장까지만 하며, 제출은 사용자가 직접 한다. Use for filling job application forms, 지원서 작성, 입사지원서 자동 입력, greetinghr."
 ---
 
 # 웹 지원서 채우기
@@ -33,7 +33,8 @@ description: "그리팅·자체 채용 홈페이지 등 웹 채용 지원서를 
 - 민감 정보(병역, 보훈, 장애 등)는 문항이 있을 때만 묻는다.
 
 ## 3. 입력
-- 폼 종류별 요령: 그리팅은 `references/greeting.md`, 그 밖의 폼은 `references/forms.md`를 읽고 따른다.
+- 먼저 지원서 주소로 어느 ATS인지 `references/ats.md`의 판별 표에서 찾는다. 요령 파일이 있으면(그리팅 `greeting.md`, 나인하이어 `ninehire.md`) 그것을, 없으면 `references/forms.md`와 ats.md의 "처음 보는 ATS" 절차를 따른다.
+- 잡코리아·인크루트·사람인 **즉시지원**은 양식이 없고 사이트 이력서가 넘어간다. ats.md의 "포털 즉시지원" 절을 따른다.
 - 반복 항목(학력·경력·자격)은 profile.md의 최신순으로 넣는다.
 - 단계(페이지)를 넘길 때마다 **임시저장**한다.
 - 선택 결과가 의도와 다를 수 있는 드롭다운·날짜는 입력 후 화면을 확인한다.
